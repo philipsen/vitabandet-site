@@ -1,7 +1,7 @@
 ---
 title: "Day 2 — aap aap aa"
 date: 2026-12-10
-draft: false
+draft: true
 ---
 
 **Planned:** aap aap aa ·  km  

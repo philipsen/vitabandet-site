@@ -1,7 +1,7 @@
 ---
 title: "Day 1 — Test Run"
 date: 2026-12-10
-draft: false
+draft: true
 ---
 
 **Planned:** Test Run ·  km  
