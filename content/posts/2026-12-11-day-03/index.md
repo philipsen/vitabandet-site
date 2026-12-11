@@ -1,6 +1,5 @@
 ---
-title: "Day 3 —  
-trying a day blog"
+title: "Day 3 —  trying a day blog"
 date: 2026-12-11
 draft: false
 ---

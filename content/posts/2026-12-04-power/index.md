@@ -1,9 +1,9 @@
 ---
-
-## title: "Power"  
-date: 2026-12-04  
-description: "Powering the electronics"  
+title: "Power"
+date: 2026-12-04
+description: "Powering the electronics"
 draft: false
+---
 
 Ideally one would not use any electronics at all on a trip like this. Although posible some electronics are just to tempting not to bring them and use them on the trail.
 
