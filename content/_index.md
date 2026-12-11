@@ -32,7 +32,7 @@ I've been thinking about doing the trip for a couple of years. Next season — 2
 
 I'll document the preparation: gear, food, the route, and how to get to the mountains and back. On this page on github: [https://github.com/philipsen/VitaBandet/tree/main](https://github.com/philipsen/VitaBandet/tree/main), is all the background information I collected ans scaped from the internet, to prepare for the trip, selecting gear and the route.
 
-- [Log](/posts/) — notes from planning and from the trail
+- [Preparation](/posts/) — notes from planning and from the trail
 - [Itinerary](/itinerary/) — the day-by-day plan
 - [To Storlien](/posts/2026-10-11-companion-storlien/) — the first stretch with a companion
 - [Ritsem–Abisko](/ritsem-abisko/) — the stretch with two companions

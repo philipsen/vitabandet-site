@@ -45,11 +45,11 @@ That is about **1.5 L** of alkylate on each sled. My **2,160 g** of dinners is i
 
 ## On my sled
 
-**Jemtlander 14**, with the **Sleeper 200** strapped on. Working total **~27.9 kg**: **22.7 kg** of named kit and food, plus **~5.3 kg** of spare clothes and small items that are still estimates.
+**Jemtlander 14**, with the **Sleeper 200** strapped on. Working total **~27.8 kg**: **22.5 kg** of named kit and food, plus **~5.3 kg** of spare clothes and small items that are still estimates.
 
-Short skins stay on the sled until a climb needs them. Phone, power bank, headlamp, inReach, compass, and the day’s lunch are in the top of the bag.
+Short skins stay on the sled until a climb needs them. Phone, power bank, headlamp, the loaned inReach Mini 2, compass, and the day’s lunch are in the top of the bag. The GPSMAP 66i stays home.
 
-### Named kit and food — 22.7 kg
+### Named kit and food — 22.5 kg
 
 | Item | g |
 |------|---:|
@@ -64,7 +64,7 @@ Short skins stay on the sled until a climb needs them. Phone, power bank, headla
 | CO detector | 58 |
 | Fuel share, 1.5 L with bottles | 1,385 |
 | Short skins, Åsnes | ~200 |
-| GPSMAP 66i (inReach) | 241 |
+| inReach Mini 2, on loan (not the GPSMAP 66i) | 100 |
 | Phone, Ulefone Armor 14 Pro | 358 |
 | Power bank, Anker Zolo 20k | 353 |
 | Headlamp, Black Diamond Storm 500-R | 120 |
@@ -73,7 +73,7 @@ Short skins stay on the sled until a climb needs them. Phone, power bank, headla
 | USB cables (three USB-C, micro-USB, Suunto) | 80 |
 | Paper maps, Calazo | 400 |
 | Food for the leg, including day 1 lunch and my dinners | 6,963 |
-| **Spec** | **22,673** |
+| **Spec** | **22,532** |
 
 The food is in three flat boxes. Day 1’s lunch is the top box.
 
@@ -111,14 +111,14 @@ These are estimates. First things onto the scale: the spare clothes, the toiletr
 | Pad pump, utensils, lighters | ~150 |
 | **Estimate** | **~5,250** |
 
-Long skins (~400 g) go on the sled once they are reglued, for the steeper sections later. That pair is outside the **27.9 kg**. So are the passport pouch, skin wax, and the glue tube.
+Long skins (~400 g) go on the sled once they are reglued, for the steeper sections later. That pair is outside the **27.8 kg**. So are the passport pouch, skin wax, and the glue tube.
 
 ## Together
 
 | | kg |
 |--|---:|
 | On me, listed kit | ~4.7 |
-| On my sled | ~27.9 |
+| On my sled | ~27.8 |
 | Shared kit on the other sled | ~6.0 |
 
 Worn clothes and the bindings sit on top of the **~4.7 kg**. My sled figure moves once the **~5.3 kg** estimates are real weights, and once the tent is weighed in pieces instead of split in half. The other sled’s **~6.0 kg** is only its half of the tent, stove, fuel, stakes, and its evening meals. Their pulk, sleep kit, and the rest of their food sit on top of that.

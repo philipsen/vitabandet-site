@@ -67,7 +67,7 @@ Be at **STF Ritsem on Saturday 3 April**. On the current winter sheet the bus le
 
 ## Packing
 
-Each of you packs this. No tent and no stove. Cook in the hut kitchen. The liner covers the hut bed. Beds already have a mattress and a duvet.
+Each of you packs this. No tent and no stove. Cook in the hut kitchen. The liner covers the hut bed. Beds already have a mattress and a duvet. My inReach is a loaned Mini 2. The GPSMAP 66i stays home. Maps for me are the watch and the paper sheets.
 
 **Documents.** NKBV card, NOK and SEK, wallet, ING credit card, passport, tickets, STF number.
 

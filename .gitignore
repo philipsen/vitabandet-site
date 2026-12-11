@@ -2,5 +2,6 @@ public/
 resources/
 .hugo_build.lock
 .DS_Store
-inbox/
+
+# Field drop-box for raw GPX and camera photos. day.sh consumes it.
 inbox/

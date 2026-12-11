@@ -1,5 +1,5 @@
 ---
-title: "Preparations"
+title: "Preparation"
 description: "Notes from prep and from the trail, newest first."
 draft: false
 ---
