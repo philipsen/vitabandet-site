@@ -87,12 +87,12 @@ Dates will slip. Shop is marked on the day you use it. Elevation is a rough guid
 | 17 Mar | Tärnasjö | 19 | 161 | 132 |
 | 18 Mar | Serve | 11 | 129 | 167 |
 | 19 Mar | Ammarnäs · shop | 21 | 44 | 338 |
-| 20 Mar | past Vindelåforsen | 11 | 96 | 7 |
-| 21 Mar | past Hobacken | 21 | 501 | 263 |
+| 20 Mar | Höbäcken | 11 | 96 | 7 |
+| 21 Mar | Sjnulttjie | 21 | 501 | 263 |
 | 22 Mar | Adolfström · shop | 21 | 124 | 384 |
 | 23 Mar | Jäckvik | 21 | 444 | 475 |
-| 24 Mar | Rapadalen west | 24 | 312 | 176 |
-| 25 Mar | toward Kvikkjokk | 22 | 292 | 199 |
+| 24 Mar | Vuonatjviken | 24 | 312 | 176 |
+| 25 Mar | Duolbbavárddo | 22 | 292 | 199 |
 | 26 Mar | Barkajahka | 22 | 233 | 280 |
 | 27 Mar | Kvikkjokk · shop | 24 | 446 | 756 |
 | 28 Mar | Kvikkjokk · rest | — | — | — |

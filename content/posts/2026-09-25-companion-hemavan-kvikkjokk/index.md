@@ -21,12 +21,12 @@ The huts run Hemavan, Viterskalet, Syter, Tärnasjö, Serve, then Ammarnäs. Aft
 | 17 Mar | Tärnasjö | 19 | STF |
 | 18 Mar | Serve | 11 | STF |
 | 19 Mar | Ammarnäs | 21 | STF |
-| 20 Mar | past Vindelåforsen | 11 | tent |
-| 21 Mar | past Hobacken | 21 | tent |
+| 20 Mar | Höbäcken | 11 | tent |
+| 21 Mar | Sjnulttjie | 21 | tent |
 | 22 Mar | Adolfström | 21 | town |
 | 23 Mar | Jäckvik | 21 | tent |
-| 24 Mar | Rapadalen west | 24 | tent |
-| 25 Mar | toward Kvikkjokk | 22 | tent |
+| 24 Mar | Vuonatjviken | 24 | tent |
+| 25 Mar | Duolbbavárddo | 22 | tent |
 | 26 Mar | Barkajahka | 22 | tent |
 | 27 Mar | Kvikkjokk · shop | 24 | STF |
 | 28 Mar | Kvikkjokk · rest | — | STF |
