@@ -1,10 +1,10 @@
 {
 	"folders": [
 		{
-			"path": "../../../../VitaBandet"
+			"path": "../VitaBandet"
 		},
 		{
-			"path": "../../.."
+			"path": "."
 		}
 	],
 	"settings": {}

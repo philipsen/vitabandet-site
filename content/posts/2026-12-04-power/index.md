@@ -17,7 +17,7 @@ Ideally one would not use any electronics at all on a trip like this. Although p
 | headlamp, Storm 500-R           | Tent light                        | Off, on the sled                    | About an hour, low or mid, red inside         |
 | CO detector                     | Vestibule, while the stove is lit | Off, in the kitchen kit             | On for the melt and the cook, then off        |
 | Headset, Fairbuds XL            | Camp audio                        | Off                                 | Half an hour to an hour                       |
-| Kindle                          | Reading                           | Off, on the sled                    | Whenever. Weeks on a charge                   |
+| Tablet, Galaxy Tab A11, 8.7"       | Evening map, and the day's post   | Off, in a dry bag on the sled       | Half an hour to an hour. Brightness low      |
 | Powerbank, Zolo                 | The bank                          |                                     | One device, after the bank has warmed up      |
 
 ## A ski day
@@ -26,15 +26,15 @@ In the morning the Suunto starts a ski activity with today's leg loaded. In that
 
 Navigation on the move is the map in the watch and the paper map, in a sleeve on top of the pulk, in combination with a compass. The watch has a compass too, but I have not used it on trails yet. 
 
-The phone is in airplane mode. The phone is only used to take phtographs, and occasionally to look at the maps. 
+The phone is in airplane mode. The phone is for photographs and a short backup look at the map. The evening map, and the day's blog post, are on a small Samsung tablet, a Galaxy Tab A11. It stays off on the sled until camp. 
 
 One **Anker Zolo** (20,000 mAh, about 72 Wh) does the charging between shops. 
 
-The phone is a **Ulefone Power Armor 14 Pro**, 10,000 mAh. One fill from the bank takes about half of what a cold bank can give. The phone charges on a wall outlet, at a shop or a hut. The bank is for the smaller devices.
+The phone is a **Ulefone Power Armor 14 Pro**, 10,000 mAh. One fill from the bank takes about half of what a cold bank can give. The phone charges on a wall outlet, at a shop or a hut. The tablet does the same. One full charge of the tablet is about 20 Wh, a large bite out of a cold bank, so the bank stays for the smaller devices.
 
-A full bank, kept warm, covers about a week of tent nights. Longer gaps get one night with an outlet.
+A full bank, kept warm, covers about a week of tent nights. Longer gaps get one night with an outlet. That night also refills the tablet.
 
-A normal day pulls about 2–2.5 Wh out of the devices. The Suunto is the one that needs topping up often, because the cell is small. The Mini 2, on a 10-minute send, is claimed at about 14 days, so it charges at a rest or shopping days. 
+A normal day pulls about 2.5–4 Wh out of the devices. The tablet is the largest share, and that share comes off the tablet's own battery. The Suunto is the one that needs topping up from the bank, because the cell is small. The Mini 2, on a 10-minute send, is claimed at about 14 days, so it charges at a rest or shopping days. 
 
 ## Camp
 
@@ -42,9 +42,9 @@ The lamp goes on for pitching and for the melt. The CO detector goes on with the
 
 Then one charge, from a warm bank. The bank sits against the body for 15 minutes before anything is plugged in. One device. If two things are low, the Suunto gets the cable.
 
-After that, a short look at the phone. GPS stays off except for that look. Brightness stays low. Earbuds and the Kindle are optional and do not get a charge on a tent night.
+After that, a short look at the phone. GPS stays off except for that look. Brightness stays low. Then the tablet, if it has had fifteen minutes in the sleeping bag to warm up: the day's track on the map, and the post, half an hour to an hour, brightness low, GPS off. Earbuds are optional. Neither the phone nor the tablet gets a charge on a tent night.
 
-Before sleep the phone goes back to airplane mode, the lamp goes off, and the phone and the bank go in the foot of the bag.
+Before sleep the phone goes back to airplane mode, the tablet goes off and back in its dry bag, the lamp goes off, and the phone and the bank go in the foot of the bag.
 
 ## What gets a charge
 
@@ -56,7 +56,7 @@ Before sleep the phone goes back to airplane mode, the lamp goes off, and the ph
 | Fairbuds XL | About once a week | Full |
 | Armor 14 Pro | At a shop or a hut | Full, overnight. It takes 18 W |
 | CO detector | If it drops under 20% before a long stretch of cooking | Full |
-| Kindle | At a shop | Under 50%, or every other shop |
+| Galaxy Tab A11 | Not from the bank | Full at every shop or hut. 15 W, about 3–4 hours from empty |
 
 ### A week between outlets
 
@@ -83,7 +83,7 @@ On that last night the bank should still be around 25–35%. It is filled overni
 | Ritsem (4 Apr) → Abisko (10 Apr) | Staffed huts | Everything charges each night |
 | Abisko (12 Apr) → Treriksröset (19 Apr) | 8 ski days | The bank is sized for this. It leaves Abisko full |
 
-On a hut night the order is the bank, the phone, the Suunto, the Mini 2, then the lamp, the earbuds, and the CO detector, and the Kindle if it is due. The **Anker 100 W** brick does the work. Hut USB ports are often weak and shared. An empty bank takes about 3–4 hours. The phone can charge beside it.
+On a hut night the order is the bank, the phone, the tablet, the Suunto, the Mini 2, then the lamp, the earbuds, and the CO detector. The **Anker 100 W** brick does the work. Hut USB ports are often weak and shared. An empty bank takes about 3–4 hours. The phone and the tablet can charge beside it.
 
 Shops on the way: Storlien, Valsjöbua, Gäddede, Klimpfjäll, Hemavan, Ammarnäs, Adolfström, Kvikkjokk, Ritsem, Abisko. Each of those nights is a full refill. The percentage on the bank goes in the trail notes, so a fading cell shows up early.
 
@@ -96,7 +96,7 @@ Shops on the way: Storlien, Valsjöbua, Gäddede, Klimpfjäll, Hemavan, Ammarnä
 | Below −20 °C | The bank lives in the jacket or the bag. Charging happens inside. Expect about two thirds of the rated capacity |
 | Any | The Mini 2 port cover is dry before the cable goes in |
 
-A bank colder than about −10 °C gets warmed before it charges anything.
+A bank colder than about −10 °C gets warmed before it charges anything. The tablet gets the same warm-up before it is switched on, and it is not charged while it is cold.
 
 ## Where it rides
 
@@ -105,12 +105,12 @@ A bank colder than about −10 °C gets warmed before it charges anything.
 | Jacket | The Zolo, and the phone, off |
 | Wrist | Suunto |
 | Head | Storm, in the evening |
-| Top of the pulk | Mini 2, the wall brick, spare cables, Kindle, CO detector |
+| Top of the pulk | Mini 2, the wall brick, spare cables, the tablet in a dry bag, CO detector |
 | Foot of the bag | Phone and Zolo, once charging is done |
 
 ## Cables
 
-Three short USB-C to C cables cover the phone, the Mini 2, the earbuds, the CO detector, the Kindle, and the bank. One short micro-USB is for the Storm. A spare USB-C to C sits in the repair pouch. The Suunto has its own cable, and that cable is power only: tracks leave the watch through the Suunto app, on wifi at a shop. The 1.5 m cable from the wall brick is for hut and hotel nights.
+Three short USB-C to C cables cover the phone, the tablet, the Mini 2, the earbuds, the CO detector, and the bank. One short micro-USB is for the Storm. A spare USB-C to C sits in the repair pouch. The Suunto has its own cable, and that cable is power only: tracks leave the watch through the Suunto app, on wifi at a shop. The 1.5 m cable from the wall brick is for hut and hotel nights.
 
 ## On each device
 
@@ -126,4 +126,4 @@ Three short USB-C to C cables cover the phone, the Mini 2, the earbuds, the CO d
 
 **Fairbuds.** Camp only. Noise cancelling stays off.
 
-**Kindle.** Airplane mode. It waits for a shop.
+**Tablet.** A Galaxy Tab A11, 8.7 inches, about 335 g, 5,100 mAh. It replaces the Kindle. Airplane mode. GPS stays off: the day's track is already on the Mini 2 and the Suunto. It is only splash-resistant, so it stays in a dry bag. A week of evenings still leaves it around half full. It is full again at every shop. A cold tablet looks empty, so it warms in the bag before it is switched on, and it is not charged until it is warm.
