@@ -10,7 +10,7 @@ Hugo (Blowfish + GPX maps) · GitHub Pages via Actions · GitHub Free (public re
 
 ## Phone: post a day
 
-Clone **this** repo on the phone (Working Copy / GitHub). Do not clone the private planning repo.
+Clone **this** repo on the tablet for the daily log. The planning notes are a separate checkout (`philipsen/VitaBandet`, read with `./scripts/browse.sh`). Do not push that repo from the tablet, and do not copy those notes into this site.
 
 1. Create a folder `content/posts/YYYY-MM-DD-day-N/` (example: `2027-02-10-day-01`).
 2. Add `index.md` using the template below.

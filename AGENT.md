@@ -6,7 +6,7 @@ Use this when creating or publishing a daily log from the trail. Planning notes 
 
 - **Purpose:** Public static expedition blog for a winter ski traverse of Sweden's White Ribbon (*Vita Bandet*): Grövelsjön → Treriksröset (5 Feb – 19 Apr 2027).
 - **Live URL:** `https://vitabandet.maak-t.com` (`baseURL` in `config/_default/hugo.toml`, `static/CNAME`).
-- **Repository:** `https://github.com/philipsen/vitabandet-site` (public). Private planning notes live in a separate private repository. Do not clone that private repository onto the field tablet.
+- **Repository:** `https://github.com/philipsen/vitabandet-site` (public). Planning notes live in [`philipsen/VitaBandet`](https://github.com/philipsen/VitaBandet). The tablet may keep a read-only clone of that repo for offline reading (`./scripts/browse.sh`). Do not push it from the tablet, and do not copy those notes into this site.
 - **Static site generator:** Hugo Extended (`>= 0.162.0`). GitHub Actions builds with Hugo Extended `0.166.0`. Go modules (`go.mod`, Go `1.22`).
 - **Theme and modules** (pins in `go.mod` — do not bump them unless asked):
   - `github.com/nunocoracao/blowfish/v3` `v3.12.0`
