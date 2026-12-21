@@ -16,7 +16,7 @@ Working dates from a **5 February** start. They will slip with weather.
 | Ski out | 2 Mar | 7 Mar |
 | Hemavan | **13 Mar** · rest **14 Mar** | **13 Mar** · rest **14 Mar** |
 | Ski days | 11 | 7 |
-| Food | ICA Gäddede · top-up Klimpfjäll Handlar'n | Handlar'n on arrival |
+| Food | ICA Gäddede to Klimpfjäll · Handlar'n to Hemavan | Handlar'n on arrival |
 
 Own pulk. We share tent and stove for the tent nights. At the four Länsstyrelsen huts we sleep inside. I continue north from Hemavan; Klaartje will join there.
 
