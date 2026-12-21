@@ -1,7 +1,7 @@
 ---
-title: "Power"
+title: "Power the electronics"
 date: 2026-12-04
-description: "Powering the electronics"
+description: "Powering the electronics, what is needed and recharging"
 draft: false
 ---
 
