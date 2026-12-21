@@ -1,10 +1,9 @@
 ---
-
-## title: "Food and fuel"
-
-date: 2026-12-21  
-description: "What I eat on the trail, where I buy it, and how the stove is fuelled"  
+title: "Food and fuel"
+date: 2026-12-21
+description: "What I eat on the trail, where I buy it, and how the stove is fuelled"
 draft: false
+---
 
 The fist question is weather to buy locally ot to send packages ahead. Most people doing the vitabandet seem to do the latter. When looking into all the options for buying stuff along the trail, there seemd to me plenty of options. The advantage of buying locally, is that it is easier to adjust the quantaties to what I actually use.  Only for the first stretch, Grövelsjön to Storlien, I'll bring everthing from home. For that stretch Stef will be joining me, so we need more food anyway.
 
